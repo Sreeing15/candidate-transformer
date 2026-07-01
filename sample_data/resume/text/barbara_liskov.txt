@@ -1,0 +1,17 @@
+Barbara Liskov
+Institute Professor
+liskov@csail.mit.edu | +1 617 555 0108 | Cambridge
+
+SUMMARY
+Pioneer of data abstraction and the Liskov Substitution Principle.
+
+SKILLS
+Distributed Systems, Programming Languages, OOP
+
+EXPERIENCE
+Institute Professor — MIT CSAIL
+1972 - Present
+
+EDUCATION
+PhD Computer Science — Stanford University
+1968

@@ -1,0 +1,20 @@
+Edsger Dijkstra
+Professor
+e.dijkstra@utexas.edu | +31 20 555 0109 | Austin
+
+SUMMARY
+Contributions to algorithms and structured programming.
+
+SKILLS
+Algorithms, Formal Verification, Concurrency
+
+EXPERIENCE
+Research Fellow — Eindhoven
+1962 - 1984
+
+Professor — UT Austin
+1984 - 2002
+
+EDUCATION
+PhD — University of Amsterdam
+1956

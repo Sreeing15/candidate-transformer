@@ -1,0 +1,17 @@
+Katherine Johnson
+Aerospace Technologist
+kjohnson@nasa.gov | +1 757 555 0104 | Hampton
+
+SUMMARY
+Computed trajectories for crewed spaceflight.
+
+SKILLS
+FORTRAN, Analytic Geometry, Mathematics
+
+EXPERIENCE
+Aerospace Technologist — NASA
+1953 - 1986
+
+EDUCATION
+Mathematics — West Virginia University
+1937

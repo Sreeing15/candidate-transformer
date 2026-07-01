@@ -1,0 +1,12 @@
+full_name,email,email_alt,phone,mobile,location,country,current_title,company,skills,years_experience,linkedin,notes
+Ada Lovelace,Ada.Lovelace@Example.com,,(415) 555-0101,,"San Francisco, CA",USA,Senior Software Engineer,Analytical Engines Inc,"JS, ReactJS, Node, Python, Python",8,linkedin.com/in/adalovelace,strong referral
+Grace Hopper,grace@navy.mil,,415.555.0102,,"Arlington, VA",United States,Principal Engineer,Naval Systems,"COBOL, C++, Cpp",30,,
+Alan Turing,alan.turing@bletchley.uk,,,,Bletchley,United Kingdom,Cryptanalyst,GC&CS,"Logic, Cryptography, Mathematics",15,,
+Katherine Johnson,kjohnson@nasa.gov,katherine.j@gmail.com,(757) 555-0104,757-555-9999,"Hampton, VA",USA,Research Mathematician,NASA,"Orbital Mechanics, FORTRAN, Math",33,,
+Tim Berners-Lee,tim@w3.org,,N/A,,London,United Kingdom,Director,W3C,"HTTP, HTML, Web",35,,
+Margaret Hamilton,margaret.hamilton@mit.edu,,+1 (617) 555-0106,,"Cambridge, MA",USA,Director of Software Engineering,MIT,"Software Engineering, Fault Tolerance, Assembly",20,,
+Donald Knuth,knuth@stanford.edu,,650-555-0107,,"Stanford, CA",USA,Professor Emeritus,Stanford University,"TeX, Algorithms, Analysis of Algorithms",50,,
+Barbara Liskov,liskov@csail.mit.edu,,(617) 555-0108,,"Cambridge, MA",USA,Institute Professor,MIT CSAIL,"OOP, Distributed Systems, CLU",40,,
+Edsger Dijkstra,dijkstra@utexas.edu,,+31 20 555 0109,,"Austin, TX",Netherlands,Professor,UT Austin,"Algorithms, Concurrency, Go To Considered Harmful",45,,
+Radia Perlman,radia@sun.com,,garbage##,,"Boston, MA",Atlantis,Network Engineer,Sun Microsystems,"STP, Networking, TRILL",38,,
+Ada Lovelace,Ada.Lovelace@Example.com,,415-555-0101,,"San Francisco, CA",USA,Senior Software Engineer,Analytical Engines Inc,"JS, ReactJS, Node, Python, Python",8,linkedin.com/in/adalovelace,duplicate entry from second recruiter

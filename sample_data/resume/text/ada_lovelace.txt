@@ -1,0 +1,18 @@
+Ada Lovelace
+Software Engineer
+ada.lovelace@example.com | +1 415-555-0101 | San Francisco
+github.com/adalovelace
+
+SUMMARY
+Software engineer focused on analytical computing.
+
+SKILLS
+JavaScript, React, Node.js, Python
+
+EXPERIENCE
+Software Engineer — Analytical Engines Inc
+Jan 2019 - Present
+
+EDUCATION
+BSc Mathematics — University of London
+2012

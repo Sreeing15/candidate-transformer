@@ -1,0 +1,18 @@
+{
+  "JavaScript": ["js", "java script", "javascript", "ecmascript", "reactjs-js"],
+  "TypeScript": ["ts", "type script", "typescript"],
+  "React": ["react", "reactjs", "react.js", "react js"],
+  "Node.js": ["node", "nodejs", "node js", "node.js"],
+  "Python": ["python", "py", "python3"],
+  "C++": ["c++", "cpp", "cplusplus", "c plus plus"],
+  "C#": ["c#", "csharp", "c sharp"],
+  "Go": ["go", "golang"],
+  "Spanning Tree Protocol": ["stp", "spanning tree", "spanning tree protocol"],
+  "Object-Oriented Programming": ["oop", "object oriented programming", "object-oriented programming"],
+  "Machine Learning": ["ml", "machine learning"],
+  "Natural Language Processing": ["nlp", "natural language processing"],
+  "Mathematics": ["math", "maths", "mathematics"],
+  "FORTRAN": ["fortran"],
+  "COBOL": ["cobol"],
+  "TeX": ["tex"]
+}

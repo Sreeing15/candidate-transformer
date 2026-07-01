@@ -1,0 +1,26 @@
+{
+  "projection": {
+    "fields": [
+      { "path": "id", "from": "candidate_id", "type": "string", "required": true },
+      { "path": "full_name", "from": "full_name", "type": "string", "required": true },
+      { "path": "primary_email", "from": "emails[0]", "type": "string" },
+      { "path": "emails", "from": "emails", "type": "array" },
+      { "path": "phones", "from": "phones", "type": "array" },
+      { "path": "headline", "from": "headline", "type": "string" },
+      { "path": "location.city", "from": "location.city", "type": "string" },
+      { "path": "location.country", "from": "location.country_iso2", "type": "string" },
+      { "path": "skills", "from": "skills", "type": "array" },
+      { "path": "years_experience", "from": "years_experience", "type": "number" },
+      { "path": "current_company", "from": "experience[0].company", "type": "string" }
+    ],
+    "include_confidence": true,
+    "include_provenance": true,
+    "on_missing": "null"
+  },
+  "reliability": {
+    "weights": {
+      "recruiter_csv": 0.9,
+      "resume_pdf": 0.7
+    }
+  }
+}

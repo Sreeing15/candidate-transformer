@@ -1,0 +1,17 @@
+Radia Perlman
+Distinguished Engineer
+radia.perlman@sun.com | +1 781 555 0110 | Boston
+
+SUMMARY
+Designed the Spanning Tree Protocol; 'mother of the internet'.
+
+SKILLS
+Networking, Spanning Tree Protocol, Security
+
+EXPERIENCE
+Distinguished Engineer — Sun Microsystems
+1980 - Present
+
+EDUCATION
+PhD Computer Science — MIT
+1988

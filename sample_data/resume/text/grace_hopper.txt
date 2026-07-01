@@ -1,0 +1,17 @@
+Grace Hopper
+Distinguished Engineer
++1 415-555-0102 | Arlington
+
+SUMMARY
+Pioneer of machine-independent programming languages.
+
+SKILLS
+COBOL, C++, Assembly
+
+EXPERIENCE
+Distinguished Engineer — Naval Systems
+1985 - Present
+
+EDUCATION
+PhD Mathematics — Yale University
+1934

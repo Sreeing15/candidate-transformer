@@ -1,0 +1,17 @@
+Alan Turing
+Cryptanalyst
+Alan.Turing@Bletchley.UK | +44 20 7946 0103 | Bletchley Park
+
+SUMMARY
+Mathematician and founder of theoretical computer science.
+
+SKILLS
+Cryptography, Computability, Logic
+
+EXPERIENCE
+Cryptanalyst — GC&CS
+1938 - 1945
+
+EDUCATION
+Mathematics — King's College, Cambridge
+1934

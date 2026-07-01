@@ -1,0 +1,27 @@
+# Production dependencies — each one earns its place; no general-purpose frameworks.
+#
+# pydantic[email]  Canonical model validation, config-schema validation, and the
+#                  dynamically-built output schema. The [email] extra pulls
+#                  in `email-validator`, which backs EmailStr so invalid emails can
+#                  never enter the canonical model. One library covers all validation
+#                  surfaces, keeping validation logic declarative and centralized.
+pydantic[email]>=2.6,<3.0
+#
+# PyMuPDF          Deterministic, fast PDF text extraction for the resume extractor.
+#                  Chosen as the single PDF engine: pure
+#                  text/layout extraction, no rendering randomness, broad PDF support.
+PyMuPDF>=1.24,<2.0
+#
+# phonenumbers     Region-aware parsing and E.164 formatting of phone numbers. Hand-
+#                  rolling E.164 is error-prone (country codes, national prefixes,
+#                  extensions); this is Google's libphonenumber port and is fully
+#                  deterministic.
+phonenumbers>=8.13,<9.0
+#
+# pycountry        ISO-3166 country data for normalizing free-text countries to
+#                  Alpha-2 codes. Authoritative, offline, deterministic lookup table.
+pycountry>=23.12
+#
+# python-dateutil  Tolerant parsing of partial/ambiguous dates ("Jan 2021", "2021",
+#                  "03/2021") that we normalize to YYYY-MM. Avoids a bespoke date grammar.
+python-dateutil>=2.9,<3.0
